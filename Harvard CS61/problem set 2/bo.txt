@@ -1,0 +1,58 @@
+//1. Border relations with Canada have never been better.
+
+"x/s 4203520" will find the string.
+
+ 
+  
+//2. 1 2 4 8 16 32
+
+There are six registers functioning as storing address of each number you input. The memories that addresses point to are empty before "__isoc99_sscanf@plt" is implemented. You can read six numbers from addresses below.
+
+Each address is a multiple of 4, so they store numbers(int).
+0x7fffffffdd30
+0x7fffffffdd34
+0x7fffffffdd38
+0x7fffffffdd3c
+0x7fffffffdd40
+0x7fffffffdd44
+
+"0x400f1a <phase_2+30> add %eax,%eax" means adding current number to current number and the total number will be the next number of one of the six numbers.
+
+
+//3. 7 327
+
+easy question if you really know how to solve first and second questions.
+
+
+//4. 0 0
+
+The first number is equal to or below 14.
+40102e:	83 7c 24 08 0e       	cmpl   $0xe,0x8(%rsp)
+401033:	76 05                	jbe    40103a <phase_4+0x2e>
+
+
+It is pretty weird the rax is equal to -0.5 to meet the condition. So I just guess 0, the most probable guess.
+If the first number is 0, it will jump through the 0x401003 instruction.
+
+401003:	8d 44 00 01          	lea    0x1(%rax,%rax,1),%eax
+40104d:	85 c0                	test   %eax,%eax
+40104f:	75 07                	jne    401058 <phase_4+0x4c>
+
+
+The second number is easy to find.
+401051:	83 7c 24 0c 00       	cmpl   $0x0,0xc(%rsp)
+401056:	74 05                	je     40105d <phase_4+0x51>
+
+
+//5. 9?>567
+
+"0x401096 <phase_5+52>  and  $0xf,%edx" will output a character you have input.
+
+"x/s 0x4024b0" you will get "maduiersnfotvbylSo you think you can stop the bomb with ctrl-c, do you?".
+"0x401099 <phase_5+55>   movzbl 0x4024b0(%rdx),%edx" will choose which character above ,based on your input.
+And store it at 0x7fffffffdd50.
+
+In a word, terminal will convert your input string to a new string.
+And converted string must be equal to "flyers".
+"x/s 0x40245e" will find "flyers".
+                  
