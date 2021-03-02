@@ -1,10 +1,10 @@
-//1. Border relations with Canada have never been better.
+//answer 1. Border relations with Canada have never been better.
 
 "x/s 4203520" will find the string.
 
  
   
-//2. 1 2 4 8 16 32
+//answer 2. 1 2 4 8 16 32
 
 There are six registers functioning as storing address of each number you input. The memories that addresses point to are empty before "__isoc99_sscanf@plt" is implemented. You can read six numbers from addresses below.
 
@@ -19,12 +19,12 @@ Each address is a multiple of 4, so they store numbers(int).
 "0x400f1a <phase_2+30> add %eax,%eax" means adding current number to current number and the total number will be the next number of one of the six numbers.
 
 
-//3. 7 327
+//3.answer 7 327
 
 easy question if you really know how to solve first and second questions.
 
 
-//4. 0 0
+//4.answer 0 0
 
 The first number is equal to or below 14.
 40102e:	83 7c 24 08 0e       	cmpl   $0xe,0x8(%rsp)
@@ -44,7 +44,7 @@ The second number is easy to find.
 401056:	74 05                	je     40105d <phase_4+0x51>
 
 
-//5. 9?>567
+//5.answer 9?>567
 
 "0x401096 <phase_5+52>  and  $0xf,%edx" will output a character you have input.
 
